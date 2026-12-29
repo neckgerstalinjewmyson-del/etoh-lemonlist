@@ -156,7 +156,7 @@ export default {
             search: '',
             list: [
                 { name: "Niggerland", author: "my dihhh", verifier: "🇲🇾 Cylio", points: 200, type: "main", minimum: 59, verification: "https://www.youtube.com/watch?v=B6vj8LsZbkk", originalPlacement: 1, records: [] },
-                { name: "Tower of Niggy Wiggy", author: "my dihhh", verifier: "my dihhh", points: 180, type: "extended", minimum: 100, verification: "https://www.youtube.com/shorts/5Z6GfDvPURc", originalPlacement: 57, records: [ { user: "🇨🇿 Earl12", percent: 100, link: "#" } ] },
+                { name: "Tower of Niggy Wiggy", author: "my dihhh", verifier: "my dihhh", points: 180, type: "extended", minimum: 100, verification: "https://www.youtube.com/shorts/5Z6GfDvPURc", originalPlacement: 2, records: [ { user: "🇨🇿 Earl12", percent: 100, link: "#" } ] },
             
             ]
         };
