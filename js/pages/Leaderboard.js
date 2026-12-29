@@ -198,6 +198,7 @@ export default {
             '🇨🇿 zubnikartacka',
             '🇲🇾 Cylio',
             '🇲🇾 cylio',
+            'my dihhh',
         ];
 
 
